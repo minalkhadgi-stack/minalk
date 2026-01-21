@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Restro</title>
+    <link rel="stylesheet" href="prog1.css">
+</head>
+<body>
+
+<header>
+    <h1> Food Restro</h1>
+    <p>Connecting Restaurants & Customers</p>
+</header>
+<section class="restaurant-list">
+    <h2>Restaurants</h2>
+
+    <div class="restaurant" onclick="showMenu('Italian Bistro')">
+        <h3>Italian Bistro</h3>
+        <p>Pizza, Pasta, Desserts, Sandwich</p>
+    </div>
+
+    <div class="restaurant" onclick="showMenu('Spice Hub')">
+        <h3>Spice Hub</h3>
+        <p>Indian, Biryani, chinese</p>
+    </div>
+
+    <div class="restaurant" onclick="showMenu('Burger Point')">
+        <h3>Burger Point</h3>
+        <p>Burgers, Fries, Drinks</p>
+    </div>
+
+   
+</section>
+<section class="menu" id="menuSection">
+    <h2 id="restaurantName"></h2>
+    <ul id="menuItems"></ul>
+</section>
+
+<section class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cartItems"></ul>
+
+    <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<script src="prog1.js"></script>
+
+</body>
+</html>
